@@ -1,0 +1,16 @@
+C:\Users\Estudiante\Desktop\Fravega\bin\Debug\net8.0-windows\Fravega.exe
+C:\Users\Estudiante\Desktop\Fravega\bin\Debug\net8.0-windows\Fravega.deps.json
+C:\Users\Estudiante\Desktop\Fravega\bin\Debug\net8.0-windows\Fravega.runtimeconfig.json
+C:\Users\Estudiante\Desktop\Fravega\bin\Debug\net8.0-windows\Fravega.dll
+C:\Users\Estudiante\Desktop\Fravega\bin\Debug\net8.0-windows\Fravega.pdb
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\Fravega.Form1.resources
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\Fravega.vbproj.GenerateResource.cache
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\Fravega.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\Fravega.AssemblyInfoInputs.cache
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\Fravega.AssemblyInfo.vb
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\Fravega.vbproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\Fravega.dll
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\refint\Fravega.dll
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\Fravega.pdb
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\Fravega.genruntimeconfig.cache
+C:\Users\Estudiante\Desktop\Fravega\obj\Debug\net8.0-windows\ref\Fravega.dll
